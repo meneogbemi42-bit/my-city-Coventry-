@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-shirt sale</title>
+</head>
+
+<body>
+    <div id="t-shirt "></div>
+    <a href="/">Go to T-shirt sale</a>
+
+    <script>
+        const Tshirtlist = document.getElementById('t-shirt ');
+        new URLSearchParams(window.location.search).forEach((value, name) => {
+            Tshirtlist.append(`${name}: ${value}`)
+            Tshirtlist.append(document.createElement('br'))
+        });
+    </script>
+
+</body>
+</html>
